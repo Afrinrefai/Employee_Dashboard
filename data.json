@@ -1,0 +1,34 @@
+{
+  "employee_data": [
+    {
+      "id": 101,
+      "name": "Alice",
+      "password": "alice",
+      "role": "Manager"
+    },
+    {
+      "id": 102,
+      "name": "Thomas",
+      "password": "thomas",
+      "role": "Associate Trainee"
+    },
+    {
+      "id": 103,
+      "name": "Raji",
+      "password": "raji",
+      "role": "CEO"
+    },
+    {
+      "id": 104,
+      "name": "Reshma",
+      "password": "reshma",
+      "role": "Designer"
+    },
+    {
+      "id": 106,
+      "name": "Benny",
+      "password": "benny",
+      "role": "Developer"
+    }
+  ]
+}

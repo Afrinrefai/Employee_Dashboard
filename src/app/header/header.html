@@ -1,0 +1,11 @@
+<header *ngIf="auth.isLoggedIn">
+  <h1>Employee Dashboard</h1>
+
+  <nav>
+    <a routerLink="/dashboard">Dashboard</a>
+    <a routerLink="/employees">Employee List</a>
+    <a routerLink="/form" [class.disabled]="!auth.adminMode" (click)="!auth.adminMode">Employee Form</a>
+    <a routerLink="/admin" [class.disabled]="!auth.adminMode" (click)="!auth.adminMode">Admin Control</a>
+    <a routerLink="/login" (click)="auth.logout()">Logout</a>
+  </nav>
+</header>

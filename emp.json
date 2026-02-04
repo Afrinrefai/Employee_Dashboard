@@ -1,0 +1,18 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Alice",
+      "department": "HR",
+      "role": "Manager",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Bob",
+      "department": "IT",
+      "role": "Developer",
+      "status": "Inactive"
+    }
+  ]
+}

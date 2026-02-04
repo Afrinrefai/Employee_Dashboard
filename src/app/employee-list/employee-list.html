@@ -1,0 +1,24 @@
+<!-- <button type="button">Add Employee Details</button> -->
+
+<h1>Employee List</h1>
+<table border="1px", cellspacing = "0", cellpadding ='5px'>
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Role</th>
+            <th>Edit Action</th>
+            <th>Delete Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let emp of data">
+            <td>{{emp.id}}</td>
+            <td>{{emp.name}}</td>
+            <td>{{emp.role}}</td>
+            <td><button [disabled]="!auth.adminMode" (click)="editData(emp)">Edit</button></td>
+            <td><button [disabled]="!auth.adminMode" (click)="deleteData(emp.id)">Delete</button></td>
+        </tr>
+    </tbody>
+</table>
+

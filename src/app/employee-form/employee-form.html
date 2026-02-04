@@ -1,0 +1,9 @@
+<form [formGroup]="myform">
+    <input type="number" placeholder="Id" formControlName="id">
+    <input type="text" placeholder="Name" formControlName="name">
+    <input type="password" placeholder="Password" formControlName="password">
+    <input type="text" placeholder="Role" formControlName="role">
+    <button type="button" *ngIf="addMode" (click)="addData(myform)">Add record</button>
+    <button type="button" *ngIf="!addMode" (click)="cancelEdit()">Cancel Edit</button>
+    <button type="button" *ngIf="!addMode" (click)="saveEdit()">Save Edit</button>
+</form>
